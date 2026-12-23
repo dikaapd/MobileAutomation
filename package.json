@@ -1,7 +1,7 @@
 {
   "name": "belajarbareng-apps-automation",
   "version": "1.0.0",
-  "description": "Automation test BelajarBarengApps (WebdriverIO + Appium + Mocha + Allure)",
+  "description": "Android E2E tests for the Belajar Bareng app (WebdriverIO, Appium, Mocha, Allure)",
   "private": true,
   "type": "module",
   "engines": {
